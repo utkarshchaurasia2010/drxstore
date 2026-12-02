@@ -1,2 +1,19 @@
 *.zip
 *.sha256
+
+# Environment & secrets
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*secret*
+*credentials*
+
+# Runtime store data & uploads (keep data/schema.sql tracked)
+data/*.json
+data/.attr_marker
+data/.setup_token
+data/uploads/
+data/*.log
