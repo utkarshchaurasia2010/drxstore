@@ -1,0 +1,12 @@
+.git
+.gitignore
+start-local.bat
+data/*.json
+data/.attr_marker
+data/.setup_token
+data/uploads/
+data/*.log
+.env
+.env.*
+*.zip
+*.sha256
